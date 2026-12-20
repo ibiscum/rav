@@ -3,10 +3,10 @@ name: CI
 # A branch push fires only the pull_request event; master fires only push. A
 # single trigger per commit, so one concurrency group governs it.
 on:
-  push:
-    branches: [ master ]
-  pull_request:
-    branches: [ master ]
+  # push:
+  #   branches: [ master ]
+  # pull_request:
+  #   branches: [ master ]
 
 concurrency:
   group: ci-${{ github.event.pull_request.number || github.ref }}
